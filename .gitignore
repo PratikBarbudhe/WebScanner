@@ -1,3 +1,18 @@
+# Environment variables
+.env.*
+!.env.example
+
+# Build output
+/dist
+/client/dist
+/server/dist
+
+# Logs
+*.log
+
+# Operating system files
+Thumbs.db
+
 # dependencies
 /node_modules
 /client/node_modules
